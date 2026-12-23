@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""Archive sources for the two target/model molecule and scaffold overlap plots."""
 import csv
 import hashlib
 import shutil
