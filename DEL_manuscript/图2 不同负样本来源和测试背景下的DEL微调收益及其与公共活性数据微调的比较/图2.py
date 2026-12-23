@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-"""Add the requested all-hit molecule/scaffold overlap panels to the gain figure."""
-
 import json
 from datetime import datetime
 from pathlib import Path
