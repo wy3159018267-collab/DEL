@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-"""Prepare all-9 ZINC-negative fine-tuning datasets for ColdstartCPI."""
-
 from __future__ import annotations
 
 import argparse
